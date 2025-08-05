@@ -1,0 +1,6 @@
+2025-08-05 19:31:58.592912 | Roast | Input: Why is AI so weird | Output: You said: *Why is AI so weird*... and still thought you’d escape a roast? 😏
+2025-08-05 19:32:05.952641 | Roast | Input: happy | Output: You said: *happy*... and still thought you’d escape a roast? 😏
+2025-08-05 19:32:23.487584 | Roast | Input: happy | Output: You said: *happy*... and still thought you’d escape a roast? 😏
+2025-08-05 19:32:53.527859 | Roast | Input: laugh | Output: You said: *laugh*... and still thought you’d escape a roast? 😏
+2025-08-05 19:33:20.023345 | Compliment | Input: how | Output: You said: *how*... and still thought you’d escape a roast? 😏
+2025-08-05 19:33:39.154482 | Compliment | Input: roast bro | Output: You said: *roast bro*... and still thought you’d escape a roast? 😏
