@@ -47,7 +47,7 @@ with st.sidebar:
         🎲 Random Surprise awaits! 
     """)
     st.markdown("---")
-    st.info("Made with ❤️ by Srusti the Savage 👸")
+    st.info("Made with ❤️ by Thanuj the Savage")
 
 # 🧠 Main Title
 st.title("💣 Roastify Me")
@@ -189,4 +189,4 @@ if st.session_state.roast_history:
 
 # 👣 Footer
 st.markdown("---")
-st.caption("Made with fire & love 🔥💖 by Srusti")
+st.caption("Made with fire & love 🔥💖 by Thanuj")
